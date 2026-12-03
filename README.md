@@ -1,4 +1,10 @@
+![Material You / Звуки уведомлений](docs/material-you-suite.svg)
+
 # MY Notification
+
+> **Звуки уведомлений** · Звуковые сигналы для i3, браузерный предпросмотр и редактируемые исходники.
+
+[Предпросмотр](#предпросмотр) · [Flake](#flake) · [Редактирование звука](#редактирование-звука)
 
 Уведомления для рабочего стола Material You на i3.
 
@@ -117,3 +123,11 @@ nix develop -c python3 tools/render-sound.py all
 ```sh
 nix develop -c python3 tools/render-sound.py --analyze audio/lullaby.wav audio/error.wav audio/lullaby-*.wav
 ```
+
+## Экосистема Material You
+
+Связанные части рабочего стола, которые можно подключать отдельно.
+
+[Wallpaper-MY](https://github.com/Kostr2007/Wallpaper-MY) · генератор обоев  
+[Rofi-Material-You](https://github.com/Kostr2007/Rofi-Material-You) · лаунчер приложений  
+[Material-You-Terminal](https://github.com/Kostr2007/Material-You-Terminal) · палитра терминала
